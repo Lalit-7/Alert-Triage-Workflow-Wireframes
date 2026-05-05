@@ -66,6 +66,8 @@ This design proposes a consolidated alert triage workflow that eliminates fricti
 
 **Interaction Model**: Clicking any alert opens Screen 2 (Details Panel) without leaving the dashboard, preserving context.
 
+![Alert List Dashboard](Figma%20Screens/Screen%201%20-%20Alert%20List.png)
+
 ---
 
 ### **Screen 2: Alert Details Panel**
@@ -91,6 +93,8 @@ This design proposes a consolidated alert triage workflow that eliminates fricti
 | **Assign** | Alert requires investigation by a specialist; delegate to team member |
 | **Mark as False Positive** | Alert was triggered by approved configuration (e.g., intentionally public bucket for static website) |
 
+![Alert Details Panel](Figma%20Screens/Screen%202%20-%20Alert%20Details.png)
+
 **Design Advantage**: All information fits on one screen, eliminating the need to context-switch to external tools.
 
 ---
@@ -107,6 +111,8 @@ This design proposes a consolidated alert triage workflow that eliminates fricti
 **Content**:
 - Success message confirming the alert's new status
 - Clear return path to the dashboard for the next alert
+
+![Alert Resolved Confirmation](Figma%20Screens/Screen%203%20-%20Alert%20Resolved.png)
 
 **User Psychology**: This screen prevents doubt about whether the action was actually saved, a critical detail for high-stakes security workflows.
 
